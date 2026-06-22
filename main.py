@@ -16,3 +16,6 @@ def get_students():
 def add_student(student: dict):
     students.append(student)
     return {"message": "Student Added"}
+@app.get("/count")
+def count_students():
+    return {"count": len(students)}
